@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    image: rental-tracker:latest
+    container_name: rental-tracker-app
+    environment:
+      RENTAL_DB_PATH: /app/data/rental_tracker.db
+      RENTAL_LOG_PATH: /app/logs
+    volumes:
+      - rental-data:/app/data
+      - rental-logs:/app/logs
+    stdin_open: true
+    tty: true
+
+volumes:
+  rental-data:
+  rental-logs:
