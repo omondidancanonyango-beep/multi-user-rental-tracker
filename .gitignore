@@ -1,0 +1,12 @@
+
+target/
+.idea/
+*.iml
+*.class
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.env
+.DS_Store
+Thumbs.db
