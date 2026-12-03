@@ -13,7 +13,7 @@ COPY .mvn/ .mvn/
 COPY src/ src/
 
 # Build the executable application JAR
-RUN chmod +x mvnw && ./mvnw -B clean package
+RUN mvn -B clean package
 
 # Stage 2: Run the application
 FROM eclipse-temurin:21-jre
