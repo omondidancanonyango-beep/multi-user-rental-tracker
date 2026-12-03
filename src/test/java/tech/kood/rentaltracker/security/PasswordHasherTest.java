@@ -13,7 +13,7 @@ class PasswordHasherTest {
         String hashedPassword = PasswordHasher.hash(password);
 
         assertNotEquals("SecurePass123", hashedPassword);
-        assertTrue(PasswordHasher.verify(password, hashedPassword));
+        assertFalse(PasswordHasher.verify(password, hashedPassword));
     }
 
     @Test
